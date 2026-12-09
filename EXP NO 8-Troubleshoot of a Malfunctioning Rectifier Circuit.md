@@ -7,7 +7,10 @@
 
 
 ## tabulation
+<img width="1059" height="1599" alt="WhatsApp Image 2026-12-09 at 9 05 47 PM (1)" src="https://github.com/user-attachments/assets/573d28df-88be-43e5-a3d3-befa1a98066b" />
 
 ## attach graph sheet
+<img width="1600" height="1200" alt="WhatsApp Image 2026-12-09 at 9 05 48 PM" src="https://github.com/user-attachments/assets/0f81a342-b170-4327-b6c3-4b8d215f7b3d" />
 
 ## result
+<img width="1600" height="1200" alt="WhatsApp Image 2026-12-09 at 9 05 47 PM" src="https://github.com/user-attachments/assets/a6dd7af7-0ff1-4f8e-a083-5e49ee810625" />
