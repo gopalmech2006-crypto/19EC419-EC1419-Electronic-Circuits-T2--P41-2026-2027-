@@ -20,12 +20,8 @@
 
 
 ## LT spice circuit diagram
+<img width="1534" height="933" alt="WhatsApp Image 2026-12-09 at 8 01 32 PM" src="https://github.com/user-attachments/assets/622c85ba-2854-467a-b562-16f3fb0dbcbb" />
 
-
-## LT spice output graph
-
-## Tabulation
-
-## calculation
 
 ## result
+<img width="1600" height="1200" alt="WhatsApp Image 2026-12-09 at 8 01 31 PM" src="https://github.com/user-attachments/assets/aa36c4f8-6741-4fd5-99b9-8b71932d8d12" />
