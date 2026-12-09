@@ -12,9 +12,13 @@
 
 
 ## circuit diagram
+<img width="1580" height="862" alt="WhatsApp Image 2026-12-09 at 7 35 10 PM" src="https://github.com/user-attachments/assets/eb069ff8-60fe-4abc-a046-044a73df317d" />
 
 ## graph
+<img width="1600" height="1084" alt="WhatsApp Image 2026-12-09 at 7 35 10 PM (2)" src="https://github.com/user-attachments/assets/7a8c97c6-97fb-455c-b641-4c68e35cf86f" />
 
 ## calculation
+<img width="1600" height="1200" alt="WhatsApp Image 2026-12-09 at 7 35 10 PM (1)" src="https://github.com/user-attachments/assets/901c731f-ef84-4ca0-acfa-abba4814b2bb" />
 
 ## result
+<img width="1600" height="1506" alt="WhatsApp Image 2026-12-09 at 7 35 11 PM" src="https://github.com/user-attachments/assets/8f511b41-54b3-4261-ab35-77227197e0eb" />
