@@ -7,10 +7,10 @@
 <img width="613" height="121" alt="image" src="https://github.com/user-attachments/assets/676c5397-3c7c-4985-b376-2d3dbd73b1d9" />
 
 
-## tinker cad circuit diagram
-
-## ripple factor calculation
-
 ## output graph
+<img width="1600" height="1200" alt="WhatsApp Image 2026-12-09 at 7 46 47 PM" src="https://github.com/user-attachments/assets/09d85517-fad2-4542-95ca-345277d7ab80" />
+<img width="1600" height="1200" alt="WhatsApp Image 2026-12-09 at 7 46 47 PM (1)" src="https://github.com/user-attachments/assets/e43a1d6c-8147-43d7-9662-cf9ba7e6e0fd" />
 
 ## result
+<img width="1600" height="1200" alt="WhatsApp Image 2026-12-09 at 7 46 46 PM" src="https://github.com/user-attachments/assets/fa577c8d-5d28-4337-9368-07e57587c01b" />
+
