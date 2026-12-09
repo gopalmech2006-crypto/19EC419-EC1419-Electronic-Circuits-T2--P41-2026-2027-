@@ -7,11 +7,11 @@
 <img width="716" height="620" alt="image" src="https://github.com/user-attachments/assets/5516ee22-0e46-4a33-8922-a74538cc7b72" />
 <img width="540" height="138" alt="image" src="https://github.com/user-attachments/assets/37828781-c043-496d-9cbf-caafe7d24c44" />
 
-
-## tabulation
-
 ## output graph sheet
+<img width="1600" height="1036" alt="WhatsApp Image 2026-12-09 at 9 31 47 PM" src="https://github.com/user-attachments/assets/7a65faec-dc7e-46a4-8432-b32a6f3423ce" />
 
 ## calculation
+<img width="1600" height="1006" alt="WhatsApp Image 2026-12-09 at 9 31 46 PM" src="https://github.com/user-attachments/assets/fe2ed2e1-722f-462e-bbe5-ed38feebc45a" />
 
 ## result
+<img width="1600" height="1376" alt="WhatsApp Image 2026-12-09 at 9 31 45 PM" src="https://github.com/user-attachments/assets/d669a46e-2404-475e-a073-edf45542d1fe" />
